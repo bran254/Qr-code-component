@@ -1,0 +1,33 @@
+body{
+    display: grid;
+    background-color:  hsl(212, 45%, 89%);
+    place-content: center;
+    font-family: outfit;
+
+}
+.card{
+
+    max-width: 320px;
+    background-color: hsl(0, 0%, 100%);
+    margin-top: 10rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
+
+}
+
+.qr-image{
+    width: 100%;
+    border-radius: 0.5rem;
+}
+.qr-title{
+    font-size: 1.5rem;
+    text-align: center;
+    font-weight: 700;
+}
+.qr-text{
+    font-size: 0.938rem;
+    text-align: center ;
+    font-weight: 400;
+    width:80% ;
+    justify-self: center;
+}
